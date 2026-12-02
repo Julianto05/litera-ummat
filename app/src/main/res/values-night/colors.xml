@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Semantic Surface & Text Tokens (Dark Mode) -->
+    <color name="surface_bg">#0B1220</color>
+    <color name="surface_card">#131F33</color>
+    <color name="surface_subtle">#1B2A42</color>
+    <color name="surface_stroke">#24344D</color>
+    <color name="divider_color">#24344D</color>
+
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_muted">#94A3B8</color>
+
+    <color name="icon_primary">#CBD5E1</color>
+    <color name="icon_secondary">#64748B</color>
+
+    <color name="brand_blue">#60A5FA</color>
+    <color name="brand_blue_soft">#172B47</color>
+    <color name="brand_teal">#2DD4BF</color>
+    <color name="brand_teal_soft">#103234</color>
+    <color name="brand_amber">#FBBF24</color>
+    <color name="brand_amber_soft">#3A2811</color>
+    <color name="status_danger">#F87171</color>
+    <color name="status_danger_soft">#3B1820</color>
+
+    <!-- Interactive Component Tokens -->
+    <color name="accent_primary">#60A5FA</color>
+    <color name="button_primary_bg">#2563EB</color>
+    <color name="button_primary_text">#FFFFFF</color>
+    <color name="input_box_bg">#16243A</color>
+    <color name="toolbar_bg">#0F1C31</color>
+    <color name="toolbar_content">#F8FAFC</color>
+
+    <!-- Chip Tokens -->
+    <color name="chip_bg_unselected">#131F33</color>
+    <color name="chip_bg_selected">#2563EB</color>
+    <color name="chip_text_unselected">#CBD5E1</color>
+    <color name="chip_text_selected">#FFFFFF</color>
+
+    <!-- Feature Icon Container Tints -->
+    <color name="card_icon_bg_blue">#172B47</color>
+    <color name="card_icon_tint_blue">#60A5FA</color>
+    <color name="card_icon_bg_teal">#103234</color>
+    <color name="card_icon_tint_teal">#2DD4BF</color>
+    <color name="card_icon_bg_amber">#3A2811</color>
+    <color name="card_icon_tint_amber">#FBBF24</color>
+    <color name="card_icon_bg_navy">#1D2F4D</color>
+    <color name="card_icon_tint_navy">#93C5FD</color>
+    <color name="card_icon_bg_danger">#3B1820</color>
+    <color name="card_icon_tint_danger">#F87171</color>
+</resources>
+

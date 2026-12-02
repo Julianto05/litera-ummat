@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">LITERA UMMAT</string>
+    <string name="app_tagline">Perpustakaan Digital Universitas Muhammadiyah Mataram</string>
+    <string name="illustration">Manajemen Perpustakaan</string>
+    <string name="tentang_kami">Litera Ummat adalah aplikasi mobile resmi layanan perpustakaan yang dirancang untuk memudahkan mahasiswa Universitas Muhammadiyah Mataram dalam menemukan dan meminjam buku. Melalui aplikasi ini, mahasiswa dapat menelusuri koleksi buku berdasarkan judul, penulis, atau kategori, mencatat peminjaman secara praktis, serta memantau riwayat dan status pengembalian buku. Litera Ummat hadir untuk menumbuhkan budaya literasi serta mendukung digitalisasi layanan perpustakaan kampus.</string>
+    <string name="title_activity_maps">Lokasi Perpustakaan UMMAT</string>
+    <string name="library_address">Jl. KH. Ahmad Dahlan No. 1, Pagesangan, Kec. Mataram, Kota Mataram, NTB</string>
+    <string name="library_hours">Senin – Sabtu • 08.00 – 16.00 WITA</string>
+    <string name="library_services">Peminjaman Buku • Katalog Digital • Ruang Baca Kampus</string>
+    <string name="app_version">Versi 1.0 • UMMAT Mataram</string>
+
+    <!-- Retained legacy strings -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">LITERA UMMAT</string>
+    <string name="nav_header_subtitle">perpustakaan@ummat.ac.id</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Pengaturan</string>
+    <string name="menu_home">Beranda</string>
+    <string name="menu_gallery">Katalog</string>
+    <string name="menu_slideshow">Riwayat</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Selanjutnya</string>
+    <string name="previous">Sebelumnya</string>
+</resources>

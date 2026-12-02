@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Legacy compatibility colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#808080</color>
+    <color name="purple_500">#0D2B52</color>
+    <color name="colorPrimary">#0D2B52</color>
+    <color name="colorPrimaryDark">#071A36</color>
+    <color name="colorAccent">#1E6BB8</color>
+
+    <!-- Brand Identity Palette (Derived from LITERA UMMAT Emblem) -->
+    <color name="brand_navy">#0D2B52</color>
+    <color name="brand_navy_dark">#071A36</color>
+    <color name="brand_navy_light">#17437B</color>
+    <color name="brand_blue">#1E6BB8</color>
+    <color name="brand_blue_soft">#E7F2FD</color>
+    <color name="brand_teal">#0F8B79</color>
+    <color name="brand_teal_soft">#E2F5F2</color>
+    <color name="brand_amber">#D97706</color>
+    <color name="brand_amber_soft">#FEF3C7</color>
+    <color name="status_danger">#C62828</color>
+    <color name="status_danger_soft">#FEE2E2</color>
+
+    <!-- Semantic Surface & Text Tokens (Light Mode) -->
+    <color name="surface_bg">#F4F7FB</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_subtle">#EEF2F7</color>
+    <color name="surface_stroke">#E2E8F0</color>
+    <color name="divider_color">#E2E8F0</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="icon_primary">#475569</color>
+    <color name="icon_secondary">#94A3B8</color>
+
+    <color name="hero_text_primary">#FFFFFF</color>
+    <color name="hero_text_secondary">#D6E4F5</color>
+    <color name="hero_glass_bg">#24FFFFFF</color>
+    <color name="hero_glass_stroke">#38FFFFFF</color>
+
+    <!-- Interactive Component Tokens -->
+    <color name="accent_primary">#1E6BB8</color>
+    <color name="button_primary_bg">#0D2B52</color>
+    <color name="button_primary_text">#FFFFFF</color>
+    <color name="input_box_bg">#F8FAFC</color>
+    <color name="toolbar_bg">#0D2B52</color>
+    <color name="toolbar_content">#FFFFFF</color>
+
+    <!-- Chip Tokens -->
+    <color name="chip_bg_unselected">#FFFFFF</color>
+    <color name="chip_bg_selected">#0D2B52</color>
+    <color name="chip_text_unselected">#475569</color>
+    <color name="chip_text_selected">#FFFFFF</color>
+
+    <!-- Feature Icon Container Tints -->
+    <color name="card_icon_bg_blue">#E7F2FD</color>
+    <color name="card_icon_tint_blue">#1E6BB8</color>
+    <color name="card_icon_bg_teal">#E2F5F2</color>
+    <color name="card_icon_tint_teal">#0F8B79</color>
+    <color name="card_icon_bg_amber">#FEF3C7</color>
+    <color name="card_icon_tint_amber">#D97706</color>
+    <color name="card_icon_bg_navy">#E8EEF7</color>
+    <color name="card_icon_tint_navy">#0D2B52</color>
+    <color name="card_icon_bg_danger">#FEE2E2</color>
+    <color name="card_icon_tint_danger">#C62828</color>
+</resources>
